@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+models/churn_model.pkl
+data/*.csv
